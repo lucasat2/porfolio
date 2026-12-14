@@ -2,7 +2,7 @@
 
 Portfólio profissional para apresentar minha trajetória como Desenvolvedor Full Stack e Instrutor de Tecnologia, minhas habilidades e projetos.
 
-🔗 **Acesse:** https://lucasat2.github.io/portfolio/
+🔗 **Acesse:** https://lucasat2.github.io/porfolio/
 
 ![Print do portfólio](portfolio.png)
 
